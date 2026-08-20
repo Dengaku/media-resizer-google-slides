@@ -1,6 +1,6 @@
 # Media Resizer for Google Slides
 
-I built this simple desktop app to quickly turn images, MP4s, and heavy GIFs into lightweight animated GIFs that fit easily into Google Slides presentations without dragging down deck performance.
+I built this simple desktop app to quickly turn images, MP4s, and heavy GIFs into lightweight animated GIFs that fit easily into Google Slides presentations without hitting the 50mb current size limit.
 
 ## What it does
 
